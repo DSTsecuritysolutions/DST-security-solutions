@@ -9,6 +9,12 @@
     <meta name="description" content="DST Security Solutions provides approachable cybersecurity, website, and digital support services for individuals, families, and small businesses. Serving Parker, Wise and Tarrant Counties.">
 
     <style>
+        :root {
+            --royal-purple: #4b0082;
+            --royal-purple-dark: #2e1065;
+            --royal-purple-light: #5b21b6;
+        }
+
         * {
             box-sizing: border-box;
             margin: 0;
@@ -21,14 +27,14 @@
 
         body {
             font-family: Arial, Helvetica, sans-serif;
-            background: #0b0f19;
+            background: var(--royal-purple);
             color: #f4f4f5;
             line-height: 1.6;
         }
 
         header {
-            background: #080b12;
-            border-bottom: 1px solid #242a38;
+            background: var(--royal-purple-dark);
+            border-bottom: 1px solid #6d28d9;
             position: sticky;
             top: 0;
             z-index: 1000;
@@ -77,7 +83,7 @@
             text-align: center;
             padding: 80px 24px;
             background:
-                radial-gradient(circle at center, #1a2233 0%, #0b0f19 55%);
+                radial-gradient(circle at center, #6d28d9 0%, var(--royal-purple) 55%);
         }
 
         .hero-content {
@@ -160,7 +166,7 @@
         }
 
         .services {
-            background: #101522;
+            background: var(--royal-purple-light);
         }
 
         .service-grid {
@@ -197,7 +203,7 @@
         }
 
         .about {
-            background: #0b0f19;
+            background: var(--royal-purple);
         }
 
         .about-box {
@@ -212,7 +218,7 @@
         }
 
         .pricing {
-            background: #101522;
+            background: var(--royal-purple-light);
         }
 
         .pricing-grid {
@@ -256,7 +262,7 @@
 
         .contact {
             text-align: center;
-            background: #0b0f19;
+            background: var(--royal-purple);
         }
 
         .contact-box {
@@ -270,8 +276,8 @@
         }
 
         footer {
-            background: #080b12;
-            border-top: 1px solid #242a38;
+            background: var(--royal-purple-dark);
+            border-top: 1px solid #6d28d9;
             text-align: center;
             padding: 30px 20px;
             color: #858b98;
